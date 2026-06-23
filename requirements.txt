@@ -1,0 +1,6 @@
+pandas
+openpyxl
+python-dotenv
+pytest
+streamlit
+google-genai
